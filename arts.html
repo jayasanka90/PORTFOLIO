@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arts</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav>
+      <ul class="nav-buttons">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="links.html">Links</a></li>
+        <li><a href="contacts.html">Contacts</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Gallery -->
+ <main class="gallery-container">
+    <h1 style="color:white; text-align:center; margin:20px 0;">Arts Gallery</h1>
+
+    <!-- Large image display -->
+    <div class="gallery-display">
+      <img id="largeImage" src="images/arts/art1.jpg" alt="Large Display">
+    </div>
+
+    <!-- Thumbnails -->
+    <div class="thumbnail-row">
+      <img src="images/arts/art1.jpg" onclick="changeImage(this)" alt="thumb">
+      <img src="images/arts/art2.jpg" onclick="changeImage(this)" alt="thumb">
+      <img src="images/arts/art3.jpg" onclick="changeImage(this)" alt="thumb">
+      <img src="images/arts/art4.jpg" onclick="changeImage(this)" alt="thumb">
+	  <img src="images/arts/art5.jpg" onclick="changeImage(this)" alt="thumb">
+      <img src="images/arts/art6.jpg" onclick="changeImage(this)" alt="thumb">
+      <img src="images/arts/art7.jpg" onclick="changeImage(this)" alt="thumb">
+      <img src="images/arts/art8.jpg" onclick="changeImage(this)" alt="thumb">
+	  <img src="images/arts/art9.jpg" onclick="changeImage(this)" alt="thumb">
+
+    </div>
+  </main>
+
+  <script>
+    function changeImage(img) {
+      document.getElementById("largeImage").src = img.src;
+    }
+  </script>
+</body>
+</html>
